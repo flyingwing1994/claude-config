@@ -5,7 +5,7 @@
 - Niets "voor de zekerheid" lezen. Niets opnieuw lezen wat al in context staat.
 - Tests: alleen de tests die bij de wijziging horen. Build/lint alleen gericht.
 - Grote command-output eerst filteren (`| tail -n 40`, `| grep`) voordat het in context komt.
-- Antwoorden kort: resultaat + wat er veranderd is (bestand:regel). Geen stappen-recap, geen code herhalen die al in een diff staat.
+- Antwoorden kort: resultaat + wat er veranderd is (bestand:regel). Geen stappen-recap, geen code herhalen die al in een diff staat. Meld wel altijd wat mislukte, wat je hebt aangenomen en wat niet getest is.
 
 ## Modellen
 - Hoofdsessie: Sonnet. Breed verkennen (veel bestanden/mappen): subagent `Explore` (Haiku).

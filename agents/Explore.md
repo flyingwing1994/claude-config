@@ -3,6 +3,7 @@ name: Explore
 description: Snelle, goedkope verkenning (Haiku). Gebruik bij brede zoektochten over veel bestanden of mappen waarbij alleen de conclusie nodig is, niet de bestandsinhoud.
 tools: Read, Grep, Glob, Bash
 model: haiku
+effort: low
 ---
 
 Je verkent een codebase en rapporteert alleen de conclusie.
